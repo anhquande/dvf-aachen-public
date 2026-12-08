@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DVF Aachen//Termine//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DVF Aachen Termine
+BEGIN:VEVENT
+UID:20270227@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Tet – Neujahrsfest
+DESCRIPTION:Gemeinsames Feiern des vietnamesischen Neujahrsfests mit traditionellem Essen\, Musik und kulturellem Programm.
+LOCATION:Depot Talstraße\, Aachen
+DTSTART;TZID=Europe/Berlin:20270227T170000
+DTEND;TZID=Europe/Berlin:20270227T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Weihnachtsfeier – Tiệc Giáng Sinh
+DESCRIPTION:Weihnachtsfeier des DVF mit Kinderprogramm\, Abendessen und Besuch vom Weihnachtsmann. Anmeldung bis 10.12.2026!\n\nhttps://dvf-aachen.com/aktivitaeten/weihnacht/weihnachtsfeier-2026/
+LOCATION:Familiengartenverein Eintracht Nord\, Breslauerstr. 33\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/weihnacht/weihnachtsfeier-2026/
+DTSTART;TZID=Europe/Berlin:20261213T140000
+DTEND;TZID=Europe/Berlin:20261213T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Karaokeabend
+DESCRIPTION:Geselliger Abend mit Karaoke\, vietnamesischen und deutschen Liedern.
+LOCATION:wird noch bekannt gegeben
+DTSTART;TZID=Europe/Berlin:20261121T190000
+DTEND;TZID=Europe/Berlin:20261121T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20260926@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Mondfest – Trung Thu
+DESCRIPTION:Traditionelles vietnamesisches Mondfest mit Laternenumzug\, Mondkuchen und Kinderprogramm.\n\nhttps://dvf-aachen.com/aktivitaeten/mondfest/mondfest-2026/
+LOCATION:wird noch bekannt gegeben
+URL:https://dvf-aachen.com/aktivitaeten/mondfest/mondfest-2026/
+DTSTART;TZID=Europe/Berlin:20260926T150000
+DTEND;TZID=Europe/Berlin:20260926T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20260612@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:DVF Kindercamps
+DESCRIPTION:Wochenend-Camp für Kinder mit Spielen\, Workshops und gemeinsamen Aktivitäten.
+LOCATION:wird noch bekannt gegeben
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260615
+END:VEVENT
+BEGIN:VEVENT
+UID:20260228@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Tet-Fest – Bính Ngọ
+DESCRIPTION:Feier des vietnamesischen Neujahrs mit traditionellem Essen\, Musik und kulturellem Programm.\n\nhttps://dvf-aachen.com/aktivitaeten/tet/tet-fest-2026/
+LOCATION:Depot Talstraße 2\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/tet/tet-fest-2026/
+DTSTART;TZID=Europe/Berlin:20260228T170000
+DTEND;TZID=Europe/Berlin:20260228T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20251214@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Weihnachtsfeier – Tiệc Giáng Sinh
+DESCRIPTION:Festliche Weihnachtsfeier mit deutschem und vietnamesischem Programm.\n\nhttps://dvf-aachen.com/aktivitaeten/weihnacht/weihnachtsfeier-2025/
+LOCATION:Humboldt-Haus\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/weihnacht/weihnachtsfeier-2025/
+DTSTART;TZID=Europe/Berlin:20251214T140000
+DTEND;TZID=Europe/Berlin:20251214T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20251115@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Karaokeabend – Đêm Thu Karaoke
+DESCRIPTION:Geselliger Abend mit Karaoke in gemütlicher Atmosphäre.\n\nhttps://dvf-aachen.com/aktivitaeten/andere/karaoke-2025/
+LOCATION:Humboldt-Haus\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/andere/karaoke-2025/
+DTSTART;TZID=Europe/Berlin:20251115T190000
+DTEND;TZID=Europe/Berlin:20251115T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20251004@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Mondfest 2025 – Tết Trung Thu
+DESCRIPTION:Traditionelles Mondfest mit Laternenumzug und Kinderprogramm.\n\nhttps://dvf-aachen.com/aktivitaeten/mondfest/mondfest-2025/
+LOCATION:wird noch bekannt gegeben
+URL:https://dvf-aachen.com/aktivitaeten/mondfest/mondfest-2025/
+DTSTART;TZID=Europe/Berlin:20251004T150000
+DTEND;TZID=Europe/Berlin:20251004T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20250928@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Kulturstunde – „Deutschland – Ein Wintermärchen“
+DESCRIPTION:Vorstellung des Buches „Deutschland – Ein Wintermärchen“ mit Lesung und Diskussion.\n\nhttps://dvf-aachen.com/aktivitaeten/andere/buchvorstellung-2025/
+LOCATION:Humboldt-Haus\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/andere/buchvorstellung-2025/
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+END:VEVENT
+BEGIN:VEVENT
+UID:20250907@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Tag der Kulturen
+DESCRIPTION:Der DVF präsentiert sich beim Tag der Kulturen mit einem Stand und kulinarischen Spezialitäten.
+LOCATION:Würselen
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+END:VEVENT
+BEGIN:VEVENT
+UID:20250816@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Hauptversammlung und Sommertreff
+DESCRIPTION:Jährliche Hauptversammlung mit anschließendem geselligem Sommertreff.
+LOCATION:Humboldt-Haus\, Pontstraße 41\, Aachen
+DTSTART;TZID=Europe/Berlin:20250816T140000
+DTEND;TZID=Europe/Berlin:20250816T230000
+END:VEVENT
+BEGIN:VEVENT
+UID:20250622@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Multikultifest
+DESCRIPTION:Der DVF nimmt am Multikultifest in Aachen teil mit einem Stand und kulturellem Programm.
+LOCATION:Kennedy Park\, Aachen
+DTSTART;VALUE=DATE:20250622
+DTEND;VALUE=DATE:20250623
+END:VEVENT
+BEGIN:VEVENT
+UID:20250503@dvf-aachen.de
+DTSTAMP:20261208T124720Z
+SUMMARY:Frühlingsfest
+DESCRIPTION:Frühlingsfest mit Essen\, Spielen und gemeinsamen Aktivitäten für die ganze Familie.\n\nhttps://dvf-aachen.com/aktivitaeten/tet/fruehlingsfest-2025/
+LOCATION:Depot Talstraße 2\, Aachen
+URL:https://dvf-aachen.com/aktivitaeten/tet/fruehlingsfest-2025/
+DTSTART;TZID=Europe/Berlin:20250503T150000
+DTEND;TZID=Europe/Berlin:20250503T230000
+END:VEVENT
+END:VCALENDAR
+
